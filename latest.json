@@ -1,0 +1,10 @@
+{
+  "version": "0.1.86",
+  "pub_date": "2026-12-10T14:18:02Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdTJJMGpJMVBOUndUUWFHL1k5aVpra3kxMGJWUzNqTWxyRmNMekg5V0VoSnpDb3dEQll5d3hUUVg3enB4bmlWeUZJeUY5c1ZmenA2RlBYeGFpODRnYkdpTTRQY2hrclFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEyMjgwCWZpbGU6UmUtdHJhY2tfMC4xLjg2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODYKcHc5UXFVb09NbnlPZC9QcEl5NUxkZG5lS0lEa2xyd1RhR0hiNEYxV2FvREQzbGI0ckNESlh4N0FEemN0aXE4MjYrUDVsMG9VYmZhdnR4ckpTdnM3QUE9PQo=",
+      "url": "https://github.com/Magomin/re-track-releases/raw/main/Re-track_0.1.86_x64-setup.exe"
+    }
+  }
+}
